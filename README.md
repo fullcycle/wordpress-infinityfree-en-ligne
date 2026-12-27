@@ -6,7 +6,7 @@ Tutoriel pas à pas, en français, pour installer WordPress sur InfinityFree pui
 
 - Site statique, sans service extérieur : il suffit d'ouvrir `index.html`.
 - La progression des élèves reste dans leur navigateur (localStorage). Rien n'est envoyé.
-- Captures faites avec WordPress 7.2 en français, sur un site d'exemple inventé.
+- Captures faites avec WordPress 7.2 en français, sur des sites d'exemple inventés.
 - Vérifié en décembre 2026. Source pour l'hébergement : [documentation d'InfinityFree](https://forum.infinityfree.com/c/documentation/11).
 - Police Overpass : licence dans `lib/LICENSE-overpass.txt`.
 
